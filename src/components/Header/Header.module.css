@@ -1,0 +1,19 @@
+.header {
+    height: 70px;
+    background-color: var(--dark-color);
+}
+.logo {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--light-color);
+    font-size: var(--text-size-lg);
+}
+.link {
+    color: var(--light-color);
+}
+
+.header > .container {
+    display: flex;
+    height: 100%;
+    align-items: center;
+    justify-content: space-between;
+}

@@ -1,0 +1,13 @@
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+body {
+    background-color: var(--light-color);
+}
+
+body * {
+    font-family: Arial, Helvetica, sans-serif;
+}

@@ -1,0 +1,15 @@
+:root {
+    --gold-color: rgb(215, 163, 19);
+    --light-color: #fff;
+    --dark-color: #000;
+    --text-size-lg: 28px;
+}
+
+/* :root {
+    --gold-color: rgb(215, 163, 19);
+    --light-color: #000;
+    --dark-color: #fff;
+    --text-size-lg: 48px;
+} */
+
+/* var - variable - переменная */
